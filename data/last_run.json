@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-28",
-  "run_at": "2026-11-28T03:35:37+00:00",
-  "new_relevant": 3,
-  "new_tier1": 1,
-  "new_tier2": 2,
+  "date": "2026-11-29",
+  "run_at": "2026-11-29T02:41:59+00:00",
+  "new_relevant": 0,
+  "new_tier1": 0,
+  "new_tier2": 0,
   "new_unclear": 0,
-  "closed": 4,
+  "closed": 0,
   "open": 131,
   "boards_configured": 36,
-  "boards_checked": 25,
-  "boards_failed": 11,
+  "boards_checked": 22,
+  "boards_failed": 14,
   "boards": [
     {
       "board": "greenhouse:drweng",
@@ -149,7 +149,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://keppel.wd3.myworkdayjobs.com/wday/cxs/keppel/KeppelCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://keppel.wd3.myworkdayjobs.com/wday/cxs/keppel/KeppelCareers/job/Singapore/Manager--Internal-Audit_10016201"
     },
     {
       "board": "workday:capitaland",
@@ -212,7 +212,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/job/Singapore/Intern--Communications-and-Brand-Experience-APAC_REQ-10125350"
     },
     {
       "board": "workday:ardian",
@@ -237,24 +237,24 @@
     },
     {
       "board": "workable:qcp-group",
-      "ok": true,
-      "fetched": 3,
-      "kept": 1,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/qcp-group/jobs"
     },
     {
       "board": "workable:moomoo",
-      "ok": true,
-      "fetched": 5,
-      "kept": 2,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/moomoo/jobs"
     },
     {
       "board": "workable:iglooinsure",
-      "ok": true,
-      "fetched": 1,
-      "kept": 1,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/iglooinsure/jobs"
     },
     {
       "board": "internsg",
