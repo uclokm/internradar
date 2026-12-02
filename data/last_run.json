@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
-  "run_at": "2026-12-01T10:15:35+00:00",
-  "new_relevant": 9,
-  "new_tier1": 1,
-  "new_tier2": 8,
-  "new_unclear": 2,
-  "closed": 5,
+  "date": "2026-12-03",
+  "run_at": "2026-12-02T17:04:18+00:00",
+  "new_relevant": 1,
+  "new_tier1": 0,
+  "new_tier2": 1,
+  "new_unclear": 0,
+  "closed": 1,
   "open": 133,
   "boards_configured": 36,
   "boards_checked": 25,
@@ -70,7 +70,7 @@
     {
       "board": "greenhouse:akunacapital",
       "ok": true,
-      "fetched": 2,
+      "fetched": 1,
       "kept": 0,
       "error": ""
     },
@@ -105,14 +105,14 @@
     {
       "board": "greenhouse:xendit",
       "ok": true,
-      "fetched": 8,
+      "fetched": 9,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:thunes",
       "ok": true,
-      "fetched": 8,
+      "fetched": 7,
       "kept": 0,
       "error": ""
     },
@@ -126,14 +126,14 @@
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 121,
+      "fetched": 117,
       "kept": 1,
       "error": ""
     },
     {
       "board": "greenhouse:okx",
       "ok": true,
-      "fetched": 243,
+      "fetched": 244,
       "kept": 0,
       "error": ""
     },
@@ -219,7 +219,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/job/Singapore/Compliance-Team-Intern---December-2026---Singapore--M-F-_JR1002248"
     },
     {
       "board": "workday:rhb",
@@ -231,7 +231,7 @@
     {
       "board": "workday:cdpq",
       "ok": true,
-      "fetched": 3,
+      "fetched": 2,
       "kept": 0,
       "error": ""
     },
@@ -259,8 +259,8 @@
     {
       "board": "internsg",
       "ok": true,
-      "fetched": 79,
-      "kept": 73,
+      "fetched": 82,
+      "kept": 76,
       "error": ""
     }
   ]
