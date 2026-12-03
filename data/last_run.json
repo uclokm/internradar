@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-03",
-  "run_at": "2026-12-02T17:04:18+00:00",
-  "new_relevant": 1,
+  "date": "2026-12-04",
+  "run_at": "2026-12-03T21:13:26+00:00",
+  "new_relevant": 2,
   "new_tier1": 0,
-  "new_tier2": 1,
-  "new_unclear": 0,
-  "closed": 1,
-  "open": 133,
+  "new_tier2": 2,
+  "new_unclear": 3,
+  "closed": 9,
+  "open": 129,
   "boards_configured": 36,
-  "boards_checked": 25,
-  "boards_failed": 11,
+  "boards_checked": 26,
+  "boards_failed": 10,
   "boards": [
     {
       "board": "greenhouse:drweng",
@@ -42,7 +42,7 @@
     {
       "board": "greenhouse:jumptrading",
       "ok": true,
-      "fetched": 17,
+      "fetched": 18,
       "kept": 3,
       "error": ""
     },
@@ -63,7 +63,7 @@
     {
       "board": "greenhouse:point72",
       "ok": true,
-      "fetched": 13,
+      "fetched": 12,
       "kept": 2,
       "error": ""
     },
@@ -98,28 +98,28 @@
     {
       "board": "greenhouse:stripe",
       "ok": true,
-      "fetched": 51,
+      "fetched": 50,
       "kept": 2,
       "error": ""
     },
     {
       "board": "greenhouse:xendit",
       "ok": true,
-      "fetched": 9,
+      "fetched": 11,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:thunes",
       "ok": true,
-      "fetched": 7,
+      "fetched": 6,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:coinbase",
       "ok": true,
-      "fetched": 9,
+      "fetched": 8,
       "kept": 0,
       "error": ""
     },
@@ -133,15 +133,15 @@
     {
       "board": "greenhouse:okx",
       "ok": true,
-      "fetched": 244,
+      "fetched": 245,
       "kept": 0,
       "error": ""
     },
     {
       "board": "workday:ocbc",
       "ok": true,
-      "fetched": 12,
-      "kept": 9,
+      "fetched": 4,
+      "kept": 4,
       "error": ""
     },
     {
@@ -170,7 +170,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/job/Singapore/XMLNAME-2027-28-International-Finance-Off-cycle-Intern--Singapore_46587"
     },
     {
       "board": "workday:glencorecorp",
@@ -216,10 +216,10 @@
     },
     {
       "board": "workday:ardian",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 2,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/job/Singapore/Compliance-Team-Intern---December-2026---Singapore--M-F-_JR1002248"
+      "error": ""
     },
     {
       "board": "workday:rhb",
@@ -245,7 +245,7 @@
     {
       "board": "workable:moomoo",
       "ok": true,
-      "fetched": 5,
+      "fetched": 6,
       "kept": 2,
       "error": ""
     },
@@ -259,8 +259,8 @@
     {
       "board": "internsg",
       "ok": true,
-      "fetched": 82,
-      "kept": 76,
+      "fetched": 83,
+      "kept": 77,
       "error": ""
     }
   ]
