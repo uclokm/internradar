@@ -1,15 +1,15 @@
 {
   "date": "2026-12-04",
-  "run_at": "2026-12-03T21:13:26+00:00",
-  "new_relevant": 2,
+  "run_at": "2026-12-04T10:50:22+00:00",
+  "new_relevant": 0,
   "new_tier1": 0,
-  "new_tier2": 2,
-  "new_unclear": 3,
-  "closed": 9,
-  "open": 129,
+  "new_tier2": 0,
+  "new_unclear": 0,
+  "closed": 1,
+  "open": 128,
   "boards_configured": 36,
-  "boards_checked": 26,
-  "boards_failed": 10,
+  "boards_checked": 24,
+  "boards_failed": 12,
   "boards": [
     {
       "board": "greenhouse:drweng",
@@ -119,14 +119,14 @@
     {
       "board": "greenhouse:coinbase",
       "ok": true,
-      "fetched": 8,
+      "fetched": 12,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 117,
+      "fetched": 113,
       "kept": 1,
       "error": ""
     },
@@ -170,7 +170,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/job/Singapore/XMLNAME-2027-28-International-Finance-Off-cycle-Intern--Singapore_46587"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
     },
     {
       "board": "workday:glencorecorp",
@@ -216,10 +216,10 @@
     },
     {
       "board": "workday:ardian",
-      "ok": true,
-      "fetched": 2,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
     },
     {
       "board": "workday:rhb",
@@ -238,8 +238,8 @@
     {
       "board": "workable:qcp-group",
       "ok": true,
-      "fetched": 3,
-      "kept": 1,
+      "fetched": 2,
+      "kept": 0,
       "error": ""
     },
     {
@@ -258,10 +258,10 @@
     },
     {
       "board": "internsg",
-      "ok": true,
-      "fetched": 83,
-      "kept": 77,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/shenton-research-pte-ltd-investment-research-intern/?noamp=mobile"
     }
   ]
 }
