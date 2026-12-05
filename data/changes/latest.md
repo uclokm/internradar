@@ -1,9 +1,6 @@
-# InternRadar — Fri 04 Dec 2026
+# InternRadar — Sat 05 Dec 2026
 
-0 new relevant role(s) · 1 closed · 128 open · checked 24 of 36 configured boards · **12 failed**
-
-## Closed since the last run
-- QCP — Intern, Risk (Jan - Jun 2027)
+0 new relevant role(s) · 0 closed · 128 open · checked 24 of 36 configured boards · **12 failed**
 
 ## Boards that could not be checked
 Their postings were left open (not marked closed).
@@ -17,5 +14,5 @@ Their postings were left open (not marked closed).
 - `workday:fwd` — HTTPError: 429 Client Error: Too Many Requests for url: https://fwd.wd3.myworkdayjobs.com/wday/cxs/fwd/FWDcareersite/jobs
 - `workday:hlb` — HTTPError: 429 Client Error: Too Many Requests for url: https://hlb.wd3.myworkdayjobs.com/wday/cxs/hlb/HLBCareers/jobs
 - `workday:ing` — HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs
-- `workday:ardian` — HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs
-- `internsg` — HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/shenton-research-pte-ltd-investment-research-intern/?noamp=mobile
+- `workday:ardian` — HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250
+- `internsg` — HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/arqis-ai-founders-office-intern-strategy-growth/?filter_s=MH

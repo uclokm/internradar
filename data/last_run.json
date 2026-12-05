@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
-  "run_at": "2026-12-04T10:50:22+00:00",
+  "date": "2026-12-05",
+  "run_at": "2026-12-05T03:10:10+00:00",
   "new_relevant": 0,
   "new_tier1": 0,
   "new_tier2": 0,
   "new_unclear": 0,
-  "closed": 1,
+  "closed": 0,
   "open": 128,
   "boards_configured": 36,
   "boards_checked": 24,
@@ -126,7 +126,7 @@
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 113,
+      "fetched": 112,
       "kept": 1,
       "error": ""
     },
@@ -219,7 +219,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250"
     },
     {
       "board": "workday:rhb",
@@ -245,7 +245,7 @@
     {
       "board": "workable:moomoo",
       "ok": true,
-      "fetched": 6,
+      "fetched": 7,
       "kept": 2,
       "error": ""
     },
@@ -261,7 +261,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/shenton-research-pte-ltd-investment-research-intern/?noamp=mobile"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/arqis-ai-founders-office-intern-strategy-growth/?filter_s=MH"
     }
   ]
 }
