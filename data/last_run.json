@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "run_at": "2026-12-05T03:10:10+00:00",
+  "date": "2026-12-06",
+  "run_at": "2026-12-06T02:50:05+00:00",
   "new_relevant": 0,
   "new_tier1": 0,
   "new_tier2": 0,
@@ -184,7 +184,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Singapore/Tax---NewLaw-Mid-Year-Internship--May---Aug-27-_777651WD"
     },
     {
       "board": "workday:tencent",
@@ -219,7 +219,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
     },
     {
       "board": "workday:rhb",
@@ -245,7 +245,7 @@
     {
       "board": "workable:moomoo",
       "ok": true,
-      "fetched": 7,
+      "fetched": 6,
       "kept": 2,
       "error": ""
     },
@@ -261,7 +261,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/arqis-ai-founders-office-intern-strategy-growth/?filter_s=MH"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/lit-strategy-pte-ltd-intern-business-development/?filter_s=WB"
     }
   ]
 }
