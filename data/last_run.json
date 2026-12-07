@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "run_at": "2026-12-06T02:50:05+00:00",
+  "date": "2026-12-07",
+  "run_at": "2026-12-07T02:55:15+00:00",
   "new_relevant": 0,
   "new_tier1": 0,
   "new_tier2": 0,
@@ -98,14 +98,14 @@
     {
       "board": "greenhouse:stripe",
       "ok": true,
-      "fetched": 50,
+      "fetched": 51,
       "kept": 2,
       "error": ""
     },
     {
       "board": "greenhouse:xendit",
       "ok": true,
-      "fetched": 11,
+      "fetched": 10,
       "kept": 0,
       "error": ""
     },
@@ -133,7 +133,7 @@
     {
       "board": "greenhouse:okx",
       "ok": true,
-      "fetched": 245,
+      "fetched": 243,
       "kept": 0,
       "error": ""
     },
@@ -184,14 +184,14 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Singapore/Tax---NewLaw-Mid-Year-Internship--May---Aug-27-_777651WD"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs"
     },
     {
       "board": "workday:tencent",
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/job/Singapore-CapitaSky/Tencent-Cloud---Edge-Platform-Product-Solutions-Architecture-Intern---Singapore_R108436"
     },
     {
       "board": "workday:fwd",
@@ -219,7 +219,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250"
     },
     {
       "board": "workday:rhb",
@@ -261,7 +261,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/lit-strategy-pte-ltd-intern-business-development/?filter_s=WB"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.internsg.com/job/sgpomades-trading-pte-ltd-content-creation-intern-2/?amp;utm_source=joraau"
     }
   ]
 }
