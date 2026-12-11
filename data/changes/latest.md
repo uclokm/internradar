@@ -1,22 +1,18 @@
-# InternRadar — Thu 10 Dec 2026
+# InternRadar — Fri 11 Dec 2026
 
-7 new relevant role(s) · 2 closed · 129 open · checked 26 of 36 configured boards · **10 failed**
+6 new relevant role(s) · 2 closed · 133 open · checked 26 of 36 configured boards · **10 failed**
 
 ## New roles (highest score first)
-- **84** · **PaceSetters Organisation** — [Business Analyst Intern](https://www.internsg.com/job/pacesetters-organisation-business-analyst-intern/) · Flexible start, min 6 months · Tier 2 (stretch)
-- **76** · **Chemlex** — [Data Analyst Intern](https://www.internsg.com/job/chemlex-data-analyst-intern-2/) · Flexible start, 3–6 months · Tier 1 (stretch)
-- **75** · **PaceSetters Organisation** — [Finance Intern](https://www.internsg.com/job/pacesetters-organisation-finance-intern/) · Flexible start, min 6 months · Tier 2 (stretch)
-- **74** · **IQ-EQ** — [Risk & Compliance Intern](https://www.internsg.com/job/iq-eq-risk-compliance-intern/) · Flexible start, min 6 months · Tier 2 (stretch)
-- **72** · **EtonHouse International Holdings Pte Ltd** — [Intern, Finance Data and Analytics (AI Analyst and Data Lakehouse Project)](https://www.internsg.com/job/etonhouse-international-holdings-pte-ltd-intern-finance-data-and-analytics-ai-analyst-and-data-lakehouse-project/) · 4 Jan 2027 – 3 Apr 2027 · Tier 1 (stretch)
-- **70** · **Beyond The Vines** — [Finance Intern](https://www.internsg.com/job/beyond-the-vines-finance-intern/) · Flexible start, min 3 months · Tier 1 (stretch)
-- **68** · **OCBC** — [Internship: Group Operations & Technology, Group Engineering, Digital Channels (Avatar Banking) [January to May 2027]](https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology-Division-Group-Engineering--Grp-Eng---Digital-Channels--January---May-2027-_JR00012066) · Jan 2027 – May 2027 · Tier 2 (strong)
-
-## New, dates unclear (worth a manual look)
-- OCBC — [International Wealth - Relationship Development Manager (Greater China North Asia & ASEAN)](https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Relationship-Development-Manager--Offshore-_JR00000104)
+- **91** · **OCBC** — [Internship: Group Operations & Technology, Group Engineering, Enterprise Data Management [January to May 2027]](https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133) · Jan 2027 – May 2027 · Tier 2 (strong)
+- **83** · **Tencent** — [Data & AI Analytics Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data---AI-Analytics-Intern_R108391) · min 12 weeks · Tier 1 (stretch)
+- **83** · **Tencent** — [WeChat - Data & AI Analytics Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/WeChat---Data---AI-Analytics-Intern_R108390) · min 12 weeks · Tier 1 (stretch)
+- **69** · **OCBC** — [Internship: Group Operations & Technology, Group Engineering, Trade & Payments [January to May 2027]](https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Trade---Payments--January---May-2026-_JR00011130) · Jan 2027 – May 2027 · Tier 2 (strong)
+- **68** · **FOMO Pay Pte Ltd** — [Compliance Intern](https://www.internsg.com/job/fomo-pay-pte-ltd-compliance-intern-8/) · Flexible start, min 6 months · Tier 2 (stretch)
+- **64** · **OCBC** — [Internship: Group Operations & Technology, Group Engineering, Loan Origination [January to May 2027]](https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Loan-Origination--January---May-2026-_JR00011129-1) · Jan 2027 – May 2027 · Tier 2 (strong)
 
 ## Closed since the last run
-- Qube Research & Technologies — 2027 – Internship, Quantitative Research (NLP/Deep Learning)
-- Binance — Internal Audit - Investigations Specialist
+- Adept Business Consultancy Pte Ltd — Investment & Portfolio Construction Intern
+- EtonHouse International Holdings Pte Ltd — Intern, Finance Data and Analytics (AI Analyst and Data Lakehouse Project)
 
 ## Boards that could not be checked
 Their postings were left open (not marked closed).
@@ -24,8 +20,8 @@ Their postings were left open (not marked closed).
 - `workday:capitaland` — HTTPError: 429 Client Error: Too Many Requests for url: https://capitaland.wd3.myworkdayjobs.com/wday/cxs/capitaland/CapitaLandGroup/jobs
 - `workday:mufgub` — HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-EarlyCareers/jobs
 - `workday:blackstone` — HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs
+- `workday:glencorecorp` — HTTPError: 429 Client Error: Too Many Requests for url: https://glencorecorp.wd3.myworkdayjobs.com/wday/cxs/glencorecorp/External/jobs
 - `workday:pwc` — HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs
-- `workday:tencent` — HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs
 - `workday:fwd` — HTTPError: 429 Client Error: Too Many Requests for url: https://fwd.wd3.myworkdayjobs.com/wday/cxs/fwd/FWDcareersite/jobs
 - `workday:hlb` — HTTPError: 429 Client Error: Too Many Requests for url: https://hlb.wd3.myworkdayjobs.com/wday/cxs/hlb/HLBCareers/jobs
 - `workday:ing` — HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs
