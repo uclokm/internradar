@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-12",
-  "run_at": "2026-12-12T11:33:37+00:00",
-  "new_relevant": 0,
+  "date": "2026-12-13",
+  "run_at": "2026-12-13T09:18:50+00:00",
+  "new_relevant": 1,
   "new_tier1": 0,
-  "new_tier2": 0,
+  "new_tier2": 1,
   "new_unclear": 0,
-  "closed": 0,
-  "open": 133,
+  "closed": 2,
+  "open": 132,
   "boards_configured": 36,
-  "boards_checked": 26,
-  "boards_failed": 10,
+  "boards_checked": 25,
+  "boards_failed": 11,
   "boards": [
     {
       "board": "greenhouse:drweng",
@@ -126,7 +126,7 @@
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 121,
+      "fetched": 119,
       "kept": 0,
       "error": ""
     },
@@ -156,7 +156,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capitaland.wd3.myworkdayjobs.com/wday/cxs/capitaland/CapitaLandGroup/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capitaland.wd3.myworkdayjobs.com/wday/cxs/capitaland/CapitaLandGroup/job/Singapore-Central-Singapore/Intern--Investment---Portfolio-Management--CLCTML--Jan-27---Jun-27-_JR005182-1"
     },
     {
       "board": "workday:mufgub",
@@ -167,10 +167,10 @@
     },
     {
       "board": "workday:blackstone",
-      "ok": true,
-      "fetched": 2,
-      "kept": 1,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
     },
     {
       "board": "workday:glencorecorp",
@@ -191,7 +191,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/job/Singapore-CapitaSky/Product-Management-Intern_R108315"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs"
     },
     {
       "board": "workday:fwd",
@@ -259,8 +259,8 @@
     {
       "board": "internsg",
       "ok": true,
-      "fetched": 87,
-      "kept": 81,
+      "fetched": 86,
+      "kept": 80,
       "error": ""
     }
   ]
