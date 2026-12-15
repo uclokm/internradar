@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-14",
-  "run_at": "2026-12-14T09:43:26+00:00",
+  "date": "2026-12-16",
+  "run_at": "2026-12-15T15:48:30+00:00",
   "new_relevant": 0,
   "new_tier1": 0,
   "new_tier2": 0,
   "new_unclear": 0,
-  "closed": 2,
-  "open": 130,
+  "closed": 4,
+  "open": 126,
   "boards_configured": 36,
-  "boards_checked": 26,
-  "boards_failed": 10,
+  "boards_checked": 25,
+  "boards_failed": 11,
   "boards": [
     {
       "board": "greenhouse:drweng",
       "ok": true,
-      "fetched": 16,
+      "fetched": 17,
       "kept": 0,
       "error": ""
     },
@@ -42,8 +42,8 @@
     {
       "board": "greenhouse:jumptrading",
       "ok": true,
-      "fetched": 17,
-      "kept": 3,
+      "fetched": 16,
+      "kept": 2,
       "error": ""
     },
     {
@@ -98,14 +98,14 @@
     {
       "board": "greenhouse:stripe",
       "ok": true,
-      "fetched": 52,
-      "kept": 2,
+      "fetched": 53,
+      "kept": 1,
       "error": ""
     },
     {
       "board": "greenhouse:xendit",
       "ok": true,
-      "fetched": 10,
+      "fetched": 11,
       "kept": 0,
       "error": ""
     },
@@ -119,29 +119,29 @@
     {
       "board": "greenhouse:coinbase",
       "ok": true,
-      "fetched": 7,
+      "fetched": 8,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 123,
+      "fetched": 125,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:okx",
       "ok": true,
-      "fetched": 253,
+      "fetched": 247,
       "kept": 0,
       "error": ""
     },
     {
       "board": "workday:ocbc",
       "ok": true,
-      "fetched": 6,
-      "kept": 5,
+      "fetched": 5,
+      "kept": 4,
       "error": ""
     },
     {
@@ -216,10 +216,10 @@
     },
     {
       "board": "workday:ardian",
-      "ok": true,
-      "fetched": 1,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs"
     },
     {
       "board": "workday:rhb",
@@ -231,7 +231,7 @@
     {
       "board": "workday:cdpq",
       "ok": true,
-      "fetched": 2,
+      "fetched": 1,
       "kept": 0,
       "error": ""
     },
@@ -260,7 +260,7 @@
       "board": "internsg",
       "ok": true,
       "fetched": 82,
-      "kept": 76,
+      "kept": 75,
       "error": ""
     }
   ]

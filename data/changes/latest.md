@@ -1,10 +1,12 @@
-# InternRadar — Mon 14 Dec 2026
+# InternRadar — Wed 16 Dec 2026
 
-0 new relevant role(s) · 2 closed · 130 open · checked 26 of 36 configured boards · **10 failed**
+0 new relevant role(s) · 4 closed · 126 open · checked 25 of 36 configured boards · **11 failed**
 
 ## Closed since the last run
-- Homeez Pte Ltd — Content Strategy Intern
-- Ascendance Wealth Management — Wealth Management Intern
+- Jump Trading — Campus Quantitative Researcher (Intern)
+- Stripe — Integration Reliability Engineer Intern, Technical Operations
+- OCBC — International Wealth - Relationship Development Manager (Greater China North Asia & ASEAN)
+- Changi Airport Group — Growth & Strategy Intern
 
 ## Boards that could not be checked
 Their postings were left open (not marked closed).
@@ -18,3 +20,4 @@ Their postings were left open (not marked closed).
 - `workday:fwd` — HTTPError: 429 Client Error: Too Many Requests for url: https://fwd.wd3.myworkdayjobs.com/wday/cxs/fwd/FWDcareersite/jobs
 - `workday:hlb` — HTTPError: 429 Client Error: Too Many Requests for url: https://hlb.wd3.myworkdayjobs.com/wday/cxs/hlb/HLBCareers/jobs
 - `workday:ing` — HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs
+- `workday:ardian` — HTTPError: 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs
