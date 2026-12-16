@@ -1,12 +1,11 @@
 # InternRadar — Wed 16 Dec 2026
 
-0 new relevant role(s) · 4 closed · 126 open · checked 25 of 36 configured boards · **11 failed**
+0 new relevant role(s) · 3 closed · 123 open · checked 25 of 36 configured boards · **11 failed**
 
 ## Closed since the last run
-- Jump Trading — Campus Quantitative Researcher (Intern)
-- Stripe — Integration Reliability Engineer Intern, Technical Operations
-- OCBC — International Wealth - Relationship Development Manager (Greater China North Asia & ASEAN)
-- Changi Airport Group — Growth & Strategy Intern
+- OCBC — Internship: Group Operations & Technology, Group Engineering, Loan Origination [January to May 2027]
+- One KM Private Ltd — Corporate Development and Investments Semester Analyst (6M Internship)
+- AMO — Business & Wealth Management Internship
 
 ## Boards that could not be checked
 Their postings were left open (not marked closed).
