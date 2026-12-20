@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-19",
-  "run_at": "2026-12-19T00:55:43+00:00",
-  "new_relevant": 0,
+  "date": "2026-12-20",
+  "run_at": "2026-12-20T00:11:09+00:00",
+  "new_relevant": 2,
   "new_tier1": 0,
-  "new_tier2": 0,
+  "new_tier2": 2,
   "new_unclear": 0,
-  "closed": 7,
-  "open": 111,
+  "closed": 1,
+  "open": 112,
   "boards_configured": 36,
-  "boards_checked": 26,
-  "boards_failed": 10,
+  "boards_checked": 25,
+  "boards_failed": 11,
   "boards": [
     {
       "board": "greenhouse:drweng",
@@ -167,10 +167,10 @@
     },
     {
       "board": "workday:blackstone",
-      "ok": true,
-      "fetched": 1,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
     },
     {
       "board": "workday:glencorecorp",
@@ -259,8 +259,8 @@
     {
       "board": "internsg",
       "ok": true,
-      "fetched": 71,
-      "kept": 64,
+      "fetched": 72,
+      "kept": 65,
       "error": ""
     }
   ]
