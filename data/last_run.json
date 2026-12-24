@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-23",
-  "run_at": "2026-12-23T01:49:15+00:00",
-  "new_relevant": 1,
-  "new_tier1": 1,
+  "date": "2026-12-24",
+  "run_at": "2026-12-24T01:59:55+00:00",
+  "new_relevant": 0,
+  "new_tier1": 0,
   "new_tier2": 0,
   "new_unclear": 0,
-  "closed": 1,
-  "open": 115,
+  "closed": 2,
+  "open": 113,
   "boards_configured": 36,
   "boards_checked": 26,
   "boards_failed": 10,
@@ -35,14 +35,14 @@
     {
       "board": "greenhouse:optiverus",
       "ok": true,
-      "fetched": 5,
-      "kept": 2,
+      "fetched": 4,
+      "kept": 1,
       "error": ""
     },
     {
       "board": "greenhouse:jumptrading",
       "ok": true,
-      "fetched": 15,
+      "fetched": 16,
       "kept": 2,
       "error": ""
     },
@@ -105,7 +105,7 @@
     {
       "board": "greenhouse:xendit",
       "ok": true,
-      "fetched": 9,
+      "fetched": 10,
       "kept": 0,
       "error": ""
     },
@@ -126,14 +126,14 @@
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 116,
+      "fetched": 113,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:okx",
       "ok": true,
-      "fetched": 254,
+      "fetched": 255,
       "kept": 0,
       "error": ""
     },
@@ -167,17 +167,17 @@
     },
     {
       "board": "workday:blackstone",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 1,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
+      "error": ""
     },
     {
       "board": "workday:glencorecorp",
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://glencorecorp.wd3.myworkdayjobs.com/wday/cxs/glencorecorp/External/job/Singapore/Trading-Analyst-Intern--H1-2027-_R200001794"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://glencorecorp.wd3.myworkdayjobs.com/wday/cxs/glencorecorp/External/jobs"
     },
     {
       "board": "workday:pwc",
@@ -191,14 +191,14 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/job/Singapore-CapitaSky/Tencent-Cloud---Edge-Platform-Product-Solutions-Architecture-Intern---Singapore_R108485"
     },
     {
       "board": "workday:fwd",
-      "ok": true,
-      "fetched": 1,
-      "kept": 1,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fwd.wd3.myworkdayjobs.com/wday/cxs/fwd/FWDcareersite/jobs"
     },
     {
       "board": "workday:hlb",
@@ -259,8 +259,8 @@
     {
       "board": "internsg",
       "ok": true,
-      "fetched": 67,
-      "kept": 61,
+      "fetched": 66,
+      "kept": 60,
       "error": ""
     }
   ]
