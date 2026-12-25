@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-24",
-  "run_at": "2026-12-24T01:59:55+00:00",
+  "date": "2026-12-25",
+  "run_at": "2026-12-25T01:56:38+00:00",
   "new_relevant": 0,
   "new_tier1": 0,
   "new_tier2": 0,
-  "new_unclear": 0,
-  "closed": 2,
-  "open": 113,
+  "new_unclear": 1,
+  "closed": 0,
+  "open": 114,
   "boards_configured": 36,
-  "boards_checked": 26,
-  "boards_failed": 10,
+  "boards_checked": 25,
+  "boards_failed": 11,
   "boards": [
     {
       "board": "greenhouse:drweng",
@@ -63,8 +63,8 @@
     {
       "board": "greenhouse:point72",
       "ok": true,
-      "fetched": 13,
-      "kept": 2,
+      "fetched": 16,
+      "kept": 3,
       "error": ""
     },
     {
@@ -98,7 +98,7 @@
     {
       "board": "greenhouse:stripe",
       "ok": true,
-      "fetched": 58,
+      "fetched": 57,
       "kept": 1,
       "error": ""
     },
@@ -126,14 +126,14 @@
     {
       "board": "greenhouse:binance",
       "ok": true,
-      "fetched": 113,
+      "fetched": 114,
       "kept": 0,
       "error": ""
     },
     {
       "board": "greenhouse:okx",
       "ok": true,
-      "fetched": 255,
+      "fetched": 257,
       "kept": 0,
       "error": ""
     },
@@ -167,10 +167,10 @@
     },
     {
       "board": "workday:blackstone",
-      "ok": true,
-      "fetched": 1,
+      "ok": false,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
     },
     {
       "board": "workday:glencorecorp",
@@ -191,7 +191,7 @@
       "ok": false,
       "fetched": 0,
       "kept": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/job/Singapore-CapitaSky/Tencent-Cloud---Edge-Platform-Product-Solutions-Architecture-Intern---Singapore_R108485"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs"
     },
     {
       "board": "workday:fwd",
@@ -245,7 +245,7 @@
     {
       "board": "workable:moomoo",
       "ok": true,
-      "fetched": 6,
+      "fetched": 5,
       "kept": 2,
       "error": ""
     },
