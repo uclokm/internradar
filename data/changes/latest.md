@@ -1,9 +1,10 @@
-# InternRadar — Fri 25 Dec 2026
+# InternRadar — Sat 26 Dec 2026
 
-0 new relevant role(s) · 0 closed · 114 open · checked 25 of 36 configured boards · **11 failed**
+2 new relevant role(s) · 0 closed · 116 open · checked 25 of 36 configured boards · **11 failed**
 
-## New, dates unclear (worth a manual look)
-- Point72 — [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002)
+## New roles (highest score first)
+- **73** · **Robert Bosch (SEA) Pte Ltd** — [Intern, Sales Excellence Data Analyst](https://www.internsg.com/job/robert-bosch-sea-pte-ltd-intern-sales-excellence-data-analyst/) · Flexible start · Tier 1 (stretch)
+- **70** · **Lion Global Investors Ltd** — [Intern, Finance](https://www.internsg.com/job/lion-global-investors-ltd-intern-finance-5/) · Flexible start, min 6 months · Tier 2 (stretch)
 
 ## Boards that could not be checked
 Their postings were left open (not marked closed).
